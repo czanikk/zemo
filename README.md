@@ -1,0 +1,2 @@
+# zemo
+some basic stuffs
